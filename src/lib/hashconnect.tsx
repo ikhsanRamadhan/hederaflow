@@ -6,7 +6,7 @@ const appMetadata = {
     name: "HederaFlow",
     description: "Seamless Smart Contracts & HBAR Payments, All in One Flow",
     icons: ["https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png"],
-    url: "https://hederaflow-i33h.vercel.app/",
+    url: "https://example.com",
 };
 
 const projectId = process.env.NEXT_PUBLIC_PROJECT_ID || "";
