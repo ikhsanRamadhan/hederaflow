@@ -4,12 +4,14 @@ import { NextResponse, NextRequest } from 'next/server';
 // List of allowed origins for CORS
 const allowedOrigins = [
     'http://localhost:3000',
-    'https://phaigo.com',
-    'https://phaigo.vercel.app',
-    'https://phaigo.xyz',
-    'https://www.phaigo.xyz',
-    'https://www.phaigo.com',
-    'https://www.phaigo.vercel.app',
+    'https://hederaflow-i33h.vercel.app/',
+    'https://www.hederaflow-i33h.vercel.app/',
+    'https://hederaflow.vercel.app/',
+    'https://hederaflow.com',
+    'https://hederaflow.xyz',
+    'https://www.hederaflow.xyz',
+    'https://www.hederaflow.com',
+    'https://www.hederaflow.vercel.app',
     // Add your production domains here
 ];
 
