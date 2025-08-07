@@ -58,7 +58,7 @@ const env = process.env.NEXT_PUBLIC_HEDERA_NETWORK || "testnet";
 export const appMetadata = {
     name: "HederaFlow",
     description: "Seamless Smart Contracts & HBAR Payments, All in One Flow",
-    url: "https://hederaflow-i33h.vercel.app/",
+    url: "https://example.com",
     icons: ["https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png"],
 };
 
