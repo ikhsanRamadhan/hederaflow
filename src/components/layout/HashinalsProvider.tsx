@@ -56,9 +56,9 @@ const PRIVATE_KEY = process.env.NEXT_PUBLIC_HEDERA_PRIVATE_KEY || "";
 const env = process.env.NEXT_PUBLIC_HEDERA_NETWORK || "testnet";
 
 export const appMetadata = {
-    name: "Hedera Project",
-    description: "Hedera Project is a TO BE CHANGED OR UPDATED",
-    url: "https://example.com",
+    name: "HederaFlow",
+    description: "Seamless Smart Contracts & HBAR Payments, All in One Flow",
+    url: "https://hederaflow-i33h.vercel.app/",
     icons: ["https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png"],
 };
 
