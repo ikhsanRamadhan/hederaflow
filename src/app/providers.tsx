@@ -9,9 +9,9 @@ const queryClient = new QueryClient();
 
 // Set up metadata
 const metadata = {
-    name: 'hedera-project',
-    description: 'hedera-project',
-    url: 'https://github.com/0xonerb/next-reown-appkit-ssr', // origin must match your domain & subdomain
+    name: 'HederaFlow',
+    description: 'Seamless Smart Contracts & HBAR Payments, All in One Flow',
+    url: 'https://hederaflow-i33h.vercel.app/', // origin must match your domain & subdomain
     icons: ['https://avatars.githubusercontent.com/u/179229932']
 };
 
