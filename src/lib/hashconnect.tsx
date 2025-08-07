@@ -3,10 +3,10 @@ import { HashConnect } from "hashconnect";
 
 const env = process.env.HEDERA_NETWORK || "testnet";
 const appMetadata = {
-    name: "Hedera Project",
-    description: "Hedera Project is a TO BE CHANGED OR UPDATED",
+    name: "HederaFlow",
+    description: "Seamless Smart Contracts & HBAR Payments, All in One Flow",
     icons: ["https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png"],
-    url: "https://example.com",
+    url: "https://hederaflow-i33h.vercel.app/",
 };
 
 const projectId = process.env.NEXT_PUBLIC_PROJECT_ID || "";
