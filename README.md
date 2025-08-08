@@ -12,4 +12,4 @@ HederaFlow is an AI-first application for the Hedera ecosystem that simplifies t
 **Video Demo**
 
 
-[![HederaFlow-demo](https://img.youtube.com/vi/YgJMWdetOnU/0.jpg)](https://www.youtube.com/watch?v=YgJMWdetOnU)
+[![HederaFlow-demo](https://img.youtube.com/vi/YgJMWdetOnU/1.jpg)](https://www.youtube.com/watch?v=YgJMWdetOnU)
